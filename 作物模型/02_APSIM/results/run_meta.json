@@ -1,0 +1,10 @@
+{
+  "n_combos": 12,
+  "n_ok": 12,
+  "failures": [],
+  "crop": "Oryza (transplanted rice)",
+  "sim_start": "2022-06-20",
+  "harvest": "2022-10-16",
+  "n_days": 119,
+  "engine": "APSIM 口径的 Python 实现（非 APSIM 本体）"
+}

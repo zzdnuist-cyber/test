@@ -1,0 +1,7 @@
+# AquaCrop 那套的依赖
+# 国内装 aquacrop 建议走阿里云源（清华源在这台机器上取不到包，官方 pypi 不通）：
+#   pip install -i https://mirrors.aliyun.com/pypi/simple/ -r requirements.txt
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+aquacrop==3.1.0

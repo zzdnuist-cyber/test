@@ -1,0 +1,9 @@
+{
+  "n_combos": 12,
+  "n_ok": 12,
+  "failures": [],
+  "crop": "PaddyRice",
+  "transplant": "2022/06/20",
+  "harvest": "2022/10/16",
+  "ksat_mm_d": 125.0
+}
